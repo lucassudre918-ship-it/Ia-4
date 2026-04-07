@@ -62,6 +62,6 @@ def hash_event(event_data):
 * Projeção Ano 1: R$ 850M em recorrência (ARR).
 
 ------------------------------
-Status do Serial #001: f4d1462 (Validado em 12/03/2026)
+Status do Serial #001: f4d1462 (Validado em 07 04 2026
 O futuro da cibersegurança brasileira não está na nuvem, está no código soberano.
 ------------------------------
